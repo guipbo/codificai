@@ -22,8 +22,9 @@ Ao final dos 90 dias, você terá:
 ## Como usar este guia
 
 - Cada fase tem **passos numerados** — execute-os na ordem.
+- Cada semana tem **um foco principal e entregáveis claros** — avance por blocos, não por microcontrole diário.
 - Cada seção tem um **Exemplo** em destaque — use como referência, não como cópia.
-- O **Exemplo Completo** no final mostra uma jornada inteira do Dia 1 ao Dia 90.
+- O **Exemplo Completo** no final mostra uma jornada inteira do início ao fim dos 90 dias.
 - Adapte os recursos e referências à sua realidade — mas não pule as etapas.
 
 ---
@@ -50,17 +51,17 @@ Antes de entrar no plano, tenha em mente o mapa de possibilidades. Você vai esc
 
 ---
 
-# FASE 1 — Clareza e Direção (Dias 1 a 14)
+# FASE 1 — Clareza e Direção (Semanas 1 e 2)
 
 > **Objetivo desta fase:** Sair do "não sei o que quero" para "sei qual trilha vou explorar e por quê".
 
 ---
 
-## Semana 1 — Autodiagnóstico e Mapeamento (Dias 1 a 7)
+## Semana 1 — Autodiagnóstico e Mapeamento
 
-### Dia 1 — Inventário de onde você está hoje
+### O que fazer nesta semana
 
-Abra um documento (pode ser no Notion, Google Docs ou até papel) e responda honestamente:
+Abra um documento (pode ser no Notion, Google Docs ou até papel) e construa um retrato honesto de onde você está hoje.
 
 **Bloco 1 — Habilidades técnicas atuais**
 - Quais linguagens de programação já usei? Com qual me sinto minimamente confortável?
@@ -79,31 +80,40 @@ Abra um documento (pode ser no Notion, Google Docs ou até papel) e responda hon
 - Tenho acesso a computador e internet estável?
 - Tenho alguma rede de contatos em tecnologia? (professoras, amigas, ex-colegas?)
 
----
-
-> **Exemplo — Inventário do Dia 1**
->
-> *Habilidades técnicas:* Linguagens: C (razoável), Python (básico), Java (vi nas aulas mas odeio). Git: sei fazer clone e commit, nunca mexi com branches. Banco de dados: vi SQL nas aulas, fiz um trabalho de CRUD com MySQL. Projetos: apenas trabalhos de faculdade.
->
-> *Interesses:* Me animo com as aulas de Algoritmos e Banco de Dados. Fico entediada com front-end — não gosto de ficar arrumando CSS. Gosto de entender como as coisas funcionam "por baixo".
->
-> *Situação:* 2° período. Tenho 1h30 por dia de segunda a sexta livres (das 19h às 20h30). Tenho uma prima que trabalha como QA em uma empresa de tecnologia.
-
----
-
-### Dia 2 — Exploração das trilhas (leitura guiada)
-
-Acesse o documento **"Carreiras em Computação — Guia Completo para Mulheres na Universidade"** e leia pelo menos 3 carreiras de áreas diferentes com atenção. Para cada uma, anote:
+Depois disso, leia pelo menos 3 carreiras de áreas diferentes no guia de carreiras e anote:
 
 - O que me chamou atenção?
 - O que me deu arrepios (no bom ou no mau sentido)?
 - Eu me imagino fazendo isso daqui a 5 anos?
 
-Não decida nada ainda. Apenas absorva.
+Feche a semana com uma pesquisa rápida de mercado:
+
+1. Acesse [LinkedIn Jobs](https://linkedin.com/jobs), [Gupy](https://gupy.io) e [Indeed Brasil](https://indeed.com.br).
+2. Pesquise as carreiras que te interessaram + "júnior" ou "estágio".
+3. Para cada trilha de interesse, analise **5 vagas**:
+   - Quais tecnologias são citadas com mais frequência?
+   - Qual formação é pedida?
+   - O que parece exigido vs. o que parece diferencial?
+4. Faça uma lista das tecnologias mais recorrentes.
+
+Por fim, tente conversar com 2 a 3 pessoas da área que te interessa.
+
+**Modelo de mensagem:**
+
+```
+Olá, [Nome]! Sou estudante de [curso] na [instituição] e estou explorando a carreira de [cargo]. Vi seu perfil e fiquei curiosa com sua trajetória em [empresa/área]. Você toparia uma conversa de 15-20 minutos para me contar um pouco sobre o dia a dia? Pode ser por vídeo ou mensagem mesmo. Sem compromisso!
+```
 
 ---
 
-> **Exemplo — Dia 2**
+> **Exemplo — Semana 1**
+>
+> *Habilidades técnicas:* Linguagens: C (razoável), Python (básico), Java (vi nas aulas mas odeio). Git: sei fazer clone e commit, nunca mexi com branches. Banco de dados: vi SQL nas aulas, fiz um trabalho de CRUD com MySQL. Projetos: apenas trabalhos de faculdade.
+>
+> *Interesses:* Me animo com as aulas de Algoritmos e Banco de Dados. Fico entediada com front-end — não gosto de ficar arrumando CSS. Gosto de entender como as coisas funcionam "por baixo".
+>
+> *Situação:* 2° período. Tenho 1h30 por dia de segunda a sexta livres e 2h no sábado. Tenho uma prima que trabalha como QA em uma empresa de tecnologia.
+>
 >
 > *Backend Developer:* Me chamou atenção o fato de que o trabalho é "invisível para o usuário" mas é o motor de tudo. Gostei da parte de modelagem de dados e APIs. Arrepios positivos: "sistemas de alta escala". Arrepios negativos: on-call noturno.
 >
@@ -112,25 +122,8 @@ Não decida nada ainda. Apenas absorva.
 > *DevOps/SRE:* Adorei a ideia de automação. Mas parece muito abstrato para começar agora.
 >
 > *Conclusão provisória:* Backend parece o caminho com mais energia. Vou explorar mais.
-
----
-
-### Dias 3 e 4 — Pesquisa de mercado real
-
-Antes de escolher uma trilha, veja o que o mercado está pedindo. Não confie só no que você leu — veja o que as empresas estão contratando.
-
-**Passo a passo:**
-1. Acesse [LinkedIn Jobs](https://linkedin.com/jobs), [Gupy](https://gupy.io) e [Indeed Brasil](https://indeed.com.br).
-2. Pesquise as carreiras que te interessaram + "júnior" ou "estágio".
-3. Para cada trilha de interesse, analise **5 vagas**:
-   - Quais tecnologias são citadas nas 5 vagas?
-   - Qual formação é pedida?
-   - O que parece exigido vs. o que parece diferencial?
-4. Faça uma lista das **tecnologias que aparecem com mais frequência** em cada trilha.
-
----
-
-> **Exemplo — Pesquisa de Mercado (Dias 3 e 4)**
+>
+> *Pesquisa de mercado da semana:*
 >
 > *Trilha analisada: Backend Developer Júnior/Estágio*
 >
@@ -149,34 +142,8 @@ Antes de escolher uma trilha, veja o que o mercado está pedindo. Não confie s�
 > *Conclusão:* Python + SQL + Git + noções de API REST é o núcleo mínimo. Docker aparece muito — vale aprender. Java aparece menos para júnior, deixo para depois.
 >
 > *Exemplo de requisito "diferencial" encontrado:* "Experiência com testes unitários (pytest)". Ainda não é obrigatório, mas vou adicionar ao plano.
-
----
-
-### Dias 5 e 6 — Conversa com pessoas da área
-
-Essa etapa é desconfortável e é exatamente por isso que ela é poderosa.
-
-**Passo a passo:**
-1. Identifique 2 a 3 pessoas que trabalham na carreira que te interessa. Podem ser:
-   - Contatos diretos (amiga, familiar, professora).
-   - Conexões do LinkedIn (procure ex-alunos da sua instituição).
-   - Membros de comunidades como WoMakersCode, Reprograma, PyLadies.
-2. Envie uma mensagem curta e direta. **Modelo:**
-
-```
-Olá, [Nome]! Sou estudante de [curso] na [instituição] e estou explorando a carreira de [cargo]. Vi seu perfil e fiquei curiosa com sua trajetória em [empresa/área]. Você toparia uma conversa de 15-20 minutos para me contar um pouco sobre o dia a dia? Pode ser por vídeo ou mensagem mesmo. Sem compromisso!
-```
-
-3. Se alguém topar, prepare 5 perguntas antes da conversa. Exemplo:
-   - O que você faz no dia a dia (de verdade, não a descrição da vaga)?
-   - O que você foi precisando aprender quando chegou no primeiro emprego?
-   - O que você faria diferente se voltasse para a minha posição?
-   - Quais são os maiores erros de quem está começando?
-   - Tem algum recurso de aprendizado que você indica?
-
----
-
-> **Exemplo — Dias 5 e 6**
+>
+> *Conversa com profissionais:*
 >
 > Enviei mensagem para 3 pessoas:
 > - Prima que trabalha como QA → respondeu rapidamente, combinamos uma call
@@ -188,22 +155,15 @@ Olá, [Nome]! Sou estudante de [curso] na [instituição] e estou explorando a c
 >
 > *Insight principal:* Construir uma API com autenticação vai ser meu meta-projeto dos 90 dias.
 
----
-
-### Dia 7 — Descanso e consolidação
-
-Não código. Não YouTube. Reserve o Dia 7 para:
-1. Reler todas as anotações da semana.
-2. Escrever um parágrafo respondendo: "Qual trilha de carreira vou explorar nos próximos 83 dias e por quê?"
-3. Compartilhar esse parágrafo com alguém (amiga, família, professora) — tornar público aumenta o compromisso.
+No fim da semana, escreva um parágrafo respondendo: "Qual trilha de carreira vou explorar nos próximos 90 dias e por quê?"
 
 ---
 
-## Semana 2 — Escolha e Planejamento (Dias 8 a 14)
+## Semana 2 — Escolha e Planejamento
 
 > Você já tem informação suficiente para fazer uma escolha boa o suficiente. Escolha boa o suficiente agora > escolha perfeita nunca.
 
-### Dia 8 — Declaração de trilha e metas
+### O que fazer nesta semana
 
 Escreva seu **Manifesto de 90 dias**. Deve ser uma página com:
 
@@ -212,6 +172,23 @@ Escreva seu **Manifesto de 90 dias**. Deve ser uma página com:
 3. **Meta ao final de 90 dias:** (uma frase específica e verificável)
 4. **Tecnologias que vou dominar:** (lista de 3 a 5, máximo)
 5. **Projeto que vou construir:** (uma frase descrevendo o que você vai entregar)
+
+Depois, monte um cronograma semanal realista:
+
+1. Pegue sua grade da faculdade da semana.
+2. Identifique os blocos de tempo disponíveis.
+3. Reserve blocos fixos para o plano de carreira.
+4. Distribua os temas da seguinte forma:
+   - **60% do tempo:** aprendizado técnico
+   - **30% do tempo:** construção do projeto
+   - **10% do tempo:** presença online e networking
+
+Na sequência, prepare o ambiente de trabalho:
+
+1. Instale as ferramentas necessárias para sua trilha.
+2. Configure Git, GitHub e o editor.
+3. Escolha **um** material principal de estudo.
+4. Crie o repositório `plano-90-dias` com o manifesto e um README inicial.
 
 ---
 
@@ -226,21 +203,6 @@ Escreva seu **Manifesto de 90 dias**. Deve ser uma página com:
 > **Tecnologias:** Python, FastAPI (ou Flask), PostgreSQL, Git avançado, Docker (básico).
 >
 > **Projeto:** API de gerenciamento de tarefas pessoais com autenticação de usuário, categorias e prioridades — feita do zero, documentada e rodando via Docker.
-
----
-
-### Dias 9 e 10 — Construção do cronograma semanal
-
-Você precisa de um plano de estudo realista. Não ambicioso — realista. Plano que você não consegue cumprir é pior que nenhum plano, porque gera culpa e abandono.
-
-**Passo a passo:**
-1. Pegue sua grade da faculdade da semana.
-2. Identifique os blocos de tempo disponíveis (mesmo que sejam só 45 minutos).
-3. Reserve blocos fixos para o plano de carreira — eles são compromissos, não "se sobrar tempo".
-4. Distribua os temas da seguinte forma:
-   - **60% do tempo:** aprendizado técnico (curso, leitura, prática guiada)
-   - **30% do tempo:** construção do projeto
-   - **10% do tempo:** presença online e networking
 
 ---
 
@@ -260,30 +222,6 @@ Você precisa de um plano de estudo realista. Não ambicioso — realista. Plano
 
 ---
 
-### Dias 11 e 12 — Montagem do ambiente de trabalho
-
-Antes de estudar, prepare o terreno.
-
-**Passo a passo (para Backend Python como exemplo):**
-
-1. **Instale o necessário:**
-   - VS Code + extensões: Python, GitLens, Docker, REST Client
-   - Python 3.12+ (via pyenv, evita conflitos de versão)
-   - Git + configure com seu nome e e-mail
-   - Docker Desktop
-   - DBeaver (para visualizar bancos de dados)
-
-2. **Configure o GitHub:**
-   - Crie/revise seu perfil: foto, bio e link para seu e-mail institucional
-   - Ative o SSH para autenticação (evita digitar senha toda hora)
-   - Crie um repositório chamado `plano-90-dias` e faça seu primeiro commit com o Manifesto
-
-3. **Escolha o material de aprendizado principal:**
-   - Pesquise cursos gratuitos e pagos para a trilha escolhida
-   - Escolha **um** curso principal — não três. Comprometa-se com ele.
-
----
-
 > **Exemplo — Ambiente e Recursos (Backend Python)**
 >
 > *Instalado:* Python 3.12 via pyenv, VS Code com extensões Python e Docker, Docker Desktop, Git configurado com SSH.
@@ -296,15 +234,7 @@ Antes de estudar, prepare o terreno.
 >
 > *Regra pessoal estabelecida:* Só avanço para o próximo módulo depois de fazer pelo menos um exercício prático. Não vou só "assistir".
 
----
-
-### Dias 13 e 14 — Revisão da Fase 1 e preparação para a Fase 2
-
-Reserve esses dois dias para:
-
-1. Revisar todas as decisões tomadas — trilha, cronograma, ambiente, material.
-2. Garantir que o ambiente está funcionando (rode um "Hello World" na linguagem escolhida via VS Code e via terminal).
-3. Escrever no repositório GitHub o seu `README.md` de plano: o que você vai construir e qual é a sua motivação.
+Feche a semana revisando trilha, cronograma, ambiente e material escolhido. Garanta que o ambiente funciona com um pequeno teste e registre no README do repositório o que você vai construir e por quê.
 
 ---
 
@@ -329,50 +259,38 @@ Reserve esses dois dias para:
 > candidatura para pelo menos 3 estágios de backend.
 >
 > ## Progresso
-> - [x] Fase 1: Clareza e Direção (Dias 1-14)
-> - [ ] Fase 2: Fundação Técnica (Dias 15-30)
-> - [ ] Fase 3: Construção e Prática (Dias 31-60)
-> - [ ] Fase 4: Visibilidade e Posicionamento (Dias 61-90)
+> - [x] Fase 1: Clareza e Direção (Semanas 1-2)
+> - [ ] Fase 2: Fundação Técnica (Semanas 3-4)
+> - [ ] Fase 3: Construção e Prática (Semanas 5-8)
+> - [ ] Fase 4: Visibilidade e Posicionamento (Semanas 9-12)
 > ```
 
 ---
 
 ---
 
-# FASE 2 — Fundação Técnica (Dias 15 a 30)
+# FASE 2 — Fundação Técnica (Semanas 3 e 4)
 
 > **Objetivo desta fase:** Construir a base de conhecimento da trilha escolhida. Ao final, você deve conseguir escrever código funcional, entender o que está fazendo e ter seu ambiente pronto para construir o projeto.
 
 ---
 
-## Semana 3 — Aprendizado Intensivo: Linguagem e Fundamentos (Dias 15 a 21)
+## Semana 3 — Aprendizado Intensivo: Linguagem e Fundamentos
 
 ### Como executar esta semana
 
 Esta semana é de aprendizado guiado. A regra é simples: **você não avança no material sem codar**. Para cada conceito aprendido, você escreve pelo menos 10 linhas de código relacionadas, salva no GitHub.
 
-**Estrutura diária sugerida:**
-- 30 min: assista/leia o conteúdo
-- 45 min: reproduza o exemplo, depois modifique para algo diferente
-- 15 min: escreva no seu diário de aprendizado (pode ser um arquivo `diario.md` no repo) o que aprendeu e o que ficou confuso
+**Estrutura sugerida para os blocos da semana:**
+- Consuma o conteúdo principal.
+- Reproduza o exemplo e adapte para algo seu.
+- Registre o que aprendeu e o que ficou confuso no `diario.md`.
 
 ---
 
 > **Exemplo — Semana 3: Fundação em Python para Backend**
 >
-> *Dia 15:* Revisão de Python: funções, listas, dicionários, list comprehensions. Exercício: escrevi uma função que lê uma lista de tarefas, filtra as completadas e retorna as pendentes ordenadas por prioridade.
->
-> *Dia 16:* HTTP + como APIs REST funcionam. Li a RFC do protocolo HTTP (só os primeiros 20% — suficiente para entender verbos e status codes). Exercício: instalei o Insomnia e fiz requisições manuais para a API pública do GitHub. Testei GET, vendo a diferença nos status codes.
->
-> *Dia 17:* FastAPI: instalei, configurei virtual environment, criei meu primeiro endpoint `GET /hello`. Exercício: criei uma rota que recebe um nome via query param e retorna uma saudação personalizada.
->
-> *Dia 18:* Pydantic: modelos de dados e validação automática. Exercício: modelei um schema de Tarefa com campos obrigatórios e opcionais. Testei o que acontece quando envio dados inválidos — FastAPI retorna 422 automaticamente.
->
-> *Dia 19:* PostgreSQL: instalei via Docker (não na máquina, nunca mais). Conectei com psycopg2. Criei uma tabela `tasks` e inseri dados via Python. Exercício: script Python que lê todas as tarefas e filtra por status.
->
-> *Dia 20:* SQLAlchemy (ORM): entendi o conceito de mapear classes Python para tabelas. Refiz o CRUD de tarefas usando SQLAlchemy em vez de SQL puro.
->
-> *Dia 21:* Revisão + commit de tudo + atualização do `diario.md`. Dúvidas anotadas: "Quando usar SQL puro vs. ORM? Qual a performance difference?"
+> Nesta semana, Julia revisou Python, estudou HTTP e APIs REST, criou seu primeiro endpoint com FastAPI, praticou validação com Pydantic e fez a primeira conexão com PostgreSQL via Docker. Também testou a diferença entre SQL puro e ORM e registrou dúvidas no `diario.md`, como: "Quando usar SQL puro vs. ORM?".
 
 ---
 
@@ -415,9 +333,9 @@ Use estas listas para guiar o que estudar na Semana 3, adaptando para sua trilha
 
 ---
 
-## Semana 4 — Aprendizado Avançado + Início do Projeto (Dias 22 a 30)
+## Semana 4 — Aprendizado Avançado + Início do Projeto
 
-### Dias 22 a 26 — Aprofundamento técnico
+### O que fazer nesta semana
 
 Continue o material da semana anterior, mas agora foque nos tópicos mais próximos do projeto que você vai construir. A pergunta que guia cada sessão de estudo é:
 
@@ -429,19 +347,9 @@ Se a resposta for "não", ou você pulou a etapa (o projeto está mal definido) 
 
 > **Exemplo — Semana 4 (Backend)**
 >
-> *Dia 22:* Autenticação JWT: como funciona (header.payload.signature), como gerar e validar tokens em Python. Exercício: criei uma rota `/login` que recebe usuário e senha e retorna um token JWT fictício.
->
-> *Dia 23:* Segurança básica: hash de senha com bcrypt. Nunca salvar senha em texto plano. Exercício: refiz o login usando bcrypt para validar a senha.
->
-> *Dia 24:* Organização de projeto: estrutura de pastas padrão em FastAPI (routers, models, schemas, services). Li sobre o padrão Repository (isola acesso ao banco).
->
-> *Dia 25:* Testes unitários com pytest: como criar um test_client do FastAPI, como mockar dependências.
->
-> *Dia 26:* Revisão e refatoração do código estudado até agora. Identificação das dúvidas que precisam ser resolvidas antes de começar o projeto.
+> Nesta semana, Julia estudou autenticação JWT, hash de senhas com bcrypt, organização de projeto em FastAPI e testes unitários com pytest. Ao mesmo tempo, foi refinando o que realmente precisaria usar no projeto final.
 
----
-
-### Dias 27 a 30 — Desenho do projeto
+### Desenho do projeto
 
 Não comece a codar o projeto antes de desenhá-lo. Codar sem arquitetura é a principal razão para reescrever tudo no meio do caminho.
 
@@ -454,7 +362,7 @@ Não comece a codar o projeto antes de desenhá-lo. Codar sem arquitetura é a p
 
 ---
 
-> **Exemplo — Desenho do Projeto (Dias 27-30)**
+> **Exemplo — Desenho do Projeto da Semana 4**
 >
 > **Projeto:** API de Gerenciamento de Tarefas — "TaskFlow"
 >
@@ -501,13 +409,13 @@ Não comece a codar o projeto antes de desenhá-lo. Codar sem arquitetura é a p
 
 ---
 
-# FASE 3 — Construção e Prática (Dias 31 a 60)
+# FASE 3 — Construção e Prática (Semanas 5 a 8)
 
 > **Objetivo desta fase:** Construir o projeto do zero ao funcionando, com código limpo, documentado e testado. Ao final, o projeto estará no GitHub pronto para ser mostrado em entrevistas e no LinkedIn.
 
 ---
 
-## Semana 5 e 6 — Desenvolvimento do núcleo (Dias 31 a 44)
+## Semana 5 e 6 — Desenvolvimento do núcleo
 
 ### Como executar
 
@@ -520,41 +428,17 @@ Divida o projeto em partes pequenas chamadas **entregas da semana**. Ao final de
 
 > **Exemplo — Semana 5: Autenticação Completa**
 >
-> *Dia 31:* Setup do projeto: estrutura de pastas, instalação de dependências (`fastapi`, `uvicorn`, `sqlalchemy`, `psycopg2`, `python-jose`, `bcrypt`), configuração do banco via Docker Compose.
->
-> *Dia 32:* Modelo de dados: classes SQLAlchemy para `User` e `Task`. Criação da migration inicial com Alembic.
->
-> *Dia 33:* Rota `POST /auth/register`: recebe email + senha, valida com Pydantic, faz hash da senha com bcrypt, salva no banco. Testei com Insomnia.
->
-> *Dia 34:* Rota `POST /auth/login`: valida email + senha, gera JWT com python-jose. Testei com Insomnia — token gerado e decodificado com jwt.io para confirmar.
->
-> *Dia 35:* Middleware de autenticação: função `get_current_user` que extrai o token do header `Authorization: Bearer <token>` e retorna o usuário. Testei com rota protegida simples `GET /me`.
->
-> *Dia 36:* Testes unitários: pytest para as funções de hash e geração de token. Primeiro teste verde! 🟢
->
-> *Dia 37:* Revisão + commit final da semana. Atualização do README com instruções de como rodar a autenticação.
+> Nesta semana, Julia fez o setup do projeto, modelou `User` e `Task`, implementou cadastro, login e uma rota protegida, além de escrever os primeiros testes de hash de senha e geração de token. A entrega da semana foi uma autenticação funcional e documentada.
 
 ---
 
 > **Exemplo — Semana 6: CRUD de Tarefas**
 >
-> *Dia 38:* Rota `POST /tasks`: criar tarefa associada ao usuário logado. Validação de campos com Pydantic.
->
-> *Dia 39:* Rota `GET /tasks`: listar tarefas do usuário logado com filtros opcionais (status, prioridade). Aprendi sobre query params no FastAPI.
->
-> *Dia 40:* Rotas `GET /tasks/{id}`, `PUT /tasks/{id}`, `DELETE /tasks/{id}`. Adicionei verificação de propriedade — usuário só pode acessar suas próprias tarefas (HTTP 403 caso tente acessar tarefa de outro).
->
-> *Dia 41:* Tratamento de erros: custom exception handlers para 404, 403, 422. Respostas de erro padronizadas em JSON.
->
-> *Dia 42:* Testes: pytest com test_client do FastAPI. Cobri os principais fluxos: criar tarefa, listar, atualizar e deletar. Mocking do banco com banco SQLite em memória para os testes.
->
-> *Dia 43:* Code review pessoal: li todo o código como se fosse revisar de outra pessoa. Eliminei 3 duplicações. Renomeei variáveis confusas.
->
-> *Dia 44:* Commit + atualização do README com exemplos de uso de todas as rotas (curl ou Insomnia).
+> Nesta semana, Julia implementou o CRUD completo de tarefas, adicionou filtros, tratou erros de forma padronizada e cobriu os fluxos principais com testes automatizados. A entrega da semana foi uma API já utilizável para o caso principal do produto.
 
 ---
 
-## Semana 7 — Qualidade e Infraestrutura (Dias 45 a 51)
+## Semana 7 — Qualidade e Infraestrutura
 
 ### O que construir nesta semana:
 
@@ -567,23 +451,11 @@ Divida o projeto em partes pequenas chamadas **entregas da semana**. Ao final de
 
 > **Exemplo — Semana 7: Docker e Testes**
 >
-> *Dia 45:* Dockerfile para FastAPI usando imagem `python:3.12-slim`. Testei rodar a aplicação dentro do container.
->
-> *Dia 46:* Docker Compose: dois serviços — `app` (FastAPI) e `db` (PostgreSQL). Rede isolada entre eles. Variáveis de ambiente via `.env.example`.
->
-> *Dia 47:* Teste de "deploy zerado": apaguei tudo localmente, fiz clone do repositório em uma pasta diferente e rodei `docker compose up`. Funcionou na primeira tentativa! Registrei esse sucesso no README.
->
-> *Dia 48:* Ampliação dos testes: cobri cenários de erro (usuário não autenticado, tarefa inexistente, dados inválidos). Cobertura chegou a 75% com `pytest-cov`.
->
-> *Dia 49:* Documentação da API: revisei os docstrings e descrições das rotas no FastAPI — isso alimenta o Swagger automático em `/docs`. Testei cada rota pela interface do Swagger.
->
-> *Dia 50:* Variáveis de ambiente: movi todas as configurações sensíveis (senha do banco, chave JWT) para `.env`. Criei `.env.example` com valores fictícios. Adicionei `.env` ao `.gitignore`.
->
-> *Dia 51:* Commit final da semana. Tag `v0.1.0` no Git (primeira versão funcional).
+> Nesta semana, Julia criou o Dockerfile, configurou o Docker Compose com app e banco, elevou a cobertura de testes para 75%, revisou a documentação automática da API e moveu configurações sensíveis para `.env`. A entrega foi a primeira versão funcional pronta para ser executada do zero.
 
 ---
 
-## Semana 8 — Polimento e Documentação (Dias 52 a 60)
+## Semana 8 — Polimento e Documentação
 
 Esta semana é sobre tornar o projeto **apresentável**. Um projeto bom com documentação ruim parece um projeto ruim.
 
@@ -603,30 +475,24 @@ Esta semana é sobre tornar o projeto **apresentável**. Um projeto bom com docu
 
 > **Exemplo — Semana 8: Polimento**
 >
-> *Dia 52-53:* Reescrevi o README do zero. Antes era confuso. Agora tem: badge de cobertura de testes, seção "Começando em 3 passos", tabela completa de rotas com exemplos de request/response.
+> Julia reescreveu o README para deixá-lo claro e apresentável, adicionou evidências visuais do sistema funcionando e documentou as principais decisões técnicas. Na revisão final de segurança, encontrou um log indevido com e-mail em texto claro e corrigiu antes de fechar a versão.
 >
-> *Dia 54:* Adicionei screenshots do Swagger mostrando todas as rotas funcionando. Gravei um GIF de 30 segundos mostrando o fluxo completo: cadastro → login → criar tarefa → listar → deletar.
->
-> *Dia 55:* Seção "Decisões Técnicas":
+> **Exemplo de seção "Decisões Técnicas":**
 > - *Por que FastAPI e não Django?* FastAPI tem performance superior para APIs puras, documentação automática com OpenAPI e validação de tipos nativa via Pydantic. Django seria excessivo para um projeto sem HTML.
 > - *Por que PostgreSQL e não MongoDB?* Os dados têm relacionamentos fortes (usuário tem tarefas). Precisamos de consistência transacional. MongoDB traria complexidade de joins sem benefício.
 > - *Por que JWT e não sessões?* A API é stateless — JWT permite escalar horizontalmente sem sessões armazenadas no servidor.
->
-> *Dia 56:* Checklist de segurança completo. Encontrei um problema: estava logando o e-mail do usuário no console em texto claro. Corrigi — agora logo apenas o ID.
->
-> *Dia 57-60:* Polimento final. Projeto pronto. ✅
 
 ---
 
 ---
 
-# FASE 4 — Visibilidade e Posicionamento (Dias 61 a 90)
+# FASE 4 — Visibilidade e Posicionamento (Semanas 9 a 12)
 
 > **Objetivo desta fase:** Tornar seu trabalho visível, expandir sua rede e começar a buscar oportunidades reais. Você já tem algo concreto para mostrar — agora é hora de mostrar.
 
 ---
 
-## Semana 9 — Presença Digital (Dias 61 a 67)
+## Semana 9 — Presença Digital
 
 ### LinkedIn — Do zero ao profissional
 
@@ -712,7 +578,7 @@ O LinkedIn é a ferramenta mais importante para conseguir estágio e emprego em 
 
 ---
 
-### Dias 65 a 67 — Primeira publicação pública
+### Primeira publicação pública
 
 Escreva e publique seu primeiro post de aprendizado. Pode ser no LinkedIn, no Dev.to ou em ambos. O tema: **o que você aprendeu nos últimos 60 dias**.
 
@@ -749,7 +615,7 @@ rodando no GitHub (link).
 
 ---
 
-## Semana 10 — Networking e Comunidade (Dias 68 a 74)
+## Semana 10 — Networking e Comunidade
 
 ### Entrar em comunidades ativas
 
@@ -773,19 +639,11 @@ rodando no GitHub (link).
 
 > **Exemplo — Networking na Semana 10**
 >
-> *Dia 68:* Entrei na WoMakersCode (Slack). Me apresentei no canal #boas-vindas: "Oi, sou [Nome], estudante de Engenharia de Computação no IFPE, estou aprendendo Backend com Python e FastAPI. Acabei de terminar minha primeira API real. Muito feliz de estar aqui!"
->
-> *Dia 69:* No canal #backend do WoMakersCode, alguém perguntou sobre a diferença entre ORM e SQL puro. Respondi com base no que aprendi no projeto. Recebi 3 reações positivas e uma follow-up question que não soube responder — pesquisei e voltei com a resposta completa. Aprendi algo novo.
->
-> *Dia 70:* Conectei no LinkedIn com 5 pessoas que comentaram no meu post da semana passada. Enviei mensagem personalizada para cada uma.
->
-> *Dia 71-72:* Participei de um evento online da PyLadies (live no YouTube). Fiz anotações e postei um resumo no LinkedIn citando as palestrantes.
->
-> *Dia 73-74:* Identifiquei uma mentora em potencial na WoMakersCode (sênior de backend em fintech). Enviei mensagem apresentando-me e pedindo 20 minutos de conversa.
+> Nesta semana, Julia entrou na WoMakersCode, se apresentou, respondeu uma dúvida técnica em comunidade, conectou-se com pessoas que interagiram com seu post, participou de um evento da PyLadies e identificou uma mentora em potencial para conversar.
 
 ---
 
-## Semana 11 — Primeira candidatura (Dias 75 a 81)
+## Semana 11 — Primeira candidatura
 
 ### Como candidatar-se sem experiência formal
 
@@ -830,23 +688,23 @@ A maioria das pessoas espera se sentir "pronta" antes de se candidatar. Essa sen
 
 ---
 
-## Semana 12 — Consolidação e Próximos Passos (Dias 82 a 90)
+## Semana 12 — Consolidação e Próximos Passos
 
-### Dias 82 a 85 — Retrospectiva dos 90 dias
+### Retrospectiva dos 90 dias
 
-Reserve esses dias para olhar para trás e documentar o que aconteceu.
+Reserve esta semana para olhar para trás e documentar o que aconteceu.
 
 **Perguntas para a retrospectiva:**
-1. O que eu sabia no Dia 1 e o que sei agora?
+1. O que eu sabia no início do ciclo e o que sei agora?
 2. Segui o cronograma? O que atrapalhou?
 3. O que funcionou melhor no processo de aprendizado?
-4. Quais eram os medos no Dia 1 que já não existem?
+4. Quais eram os medos do início do ciclo que já não existem?
 5. O que ainda está confuso e precisa de atenção?
 6. O que vou fazer diferente nos próximos 90 dias?
 
 ---
 
-> **Exemplo — Retrospectiva do Dia 85**
+> **Exemplo — Retrospectiva da Semana 12**
 >
 > *O que aprendi:* Saí de "sei Python básico e nunca construí uma API" para "tenho uma API funcional com autenticação, CRUD, testes e Docker, documentada e no GitHub".
 >
@@ -862,9 +720,9 @@ Reserve esses dias para olhar para trás e documentar o que aconteceu.
 
 ---
 
-### Dias 86 a 90 — Planejamento do próximo ciclo
+### Planejamento do próximo ciclo
 
-Os 90 dias não acabam — eles se renovam. Use os últimos dias para escrever o **Manifesto do próximo ciclo** com as mesmas seções do Dia 8.
+Os 90 dias não acabam — eles se renovam. Use a última semana para escrever o **Manifesto do próximo ciclo** com as mesmas seções do primeiro manifesto.
 
 **Adicione ao README do repositório `plano-90-dias`:**
 - A retrospectiva completa (o que aprendeu)
@@ -905,79 +763,36 @@ Os 90 dias não acabam — eles se renovam. Use os últimos dias para escrever o
 - **Período:** 2° semestre de Engenharia de Computação
 - **O que sabe:** Python básico (listas, funções, loops), SQL básico visto nas aulas, Git superficialmente (clone e commit)
 - **O que não sabe:** Nunca construiu uma API, nunca usou Docker, não tem perfil profissional online
-- **Disponibilidade:** 1h30/dia de segunda a sexta + 2h no sábado
+- **Disponibilidade:** cerca de 9 a 10 horas por semana
 - **Rede:** Uma prima que trabalha como QA, nenhum contato em backend
 
 ---
 
-## Fase 1: Dias 1 a 14 — Clareza e Direção
+## Fase 1: Semanas 1 e 2 — Clareza e Direção
 
-**Dia 1 (segunda-feira):**
-Julia abre um documento no Notion e faz o inventário honesto. Descobre que:
-- Gosta de Algoritmos e Banco de Dados nas aulas
-- Odeio CSS e tudo que é "estética"
-- Nunca construiu nada além de trabalhos
+**Semana 1:**
+Julia abre um documento no Notion e faz um inventário honesto. Descobre que gosta de Algoritmos e Banco de Dados, não gosta de front-end visual e nunca construiu nada além de trabalhos de faculdade. Depois lê o guia de carreiras, pesquisa vagas de estágio backend no LinkedIn e na Gupy e conversa com duas pessoas da área.
 
-**Dia 2 (terça-feira):**
-Lê o guia de carreiras completo. Para em Backend Developer: "Constrói a lógica que roda nos servidores" — sente que é isso. Marca o texto: "Sistemas de alta escala, concorrência, segurança."
+Ao final da semana, ela chega a uma conclusão clara: Python, SQL, Git e noções de API REST formam a base mínima para entrar em backend.
 
-**Dias 3-4 (quarta e quinta-feira):**
-Pesquisa 5 vagas de estágio backend no LinkedIn e no Gupy. Anota as tecnologias mais pedidas: Python (4/5), SQL (5/5), Git (5/5), Docker (3/5), REST API (4/5). Conclusão: Python + PostgreSQL + API REST é o caminho.
-
-**Dias 5-6 (sexta e sábado):**
-Mensagem para 3 pessoas:
-- Prima (QA): topou conversar. "Aprenda a escrever código que outras pessoas conseguem ler. Isso é mais raro do que parece."
-- Ex-aluno da faculdade (backend dev na OLX): "Se você chegar sabendo fazer um CRUD com autenticação, você já está à frente."
-- Membro PyLadies: não respondeu.
-
-**Dia 7 (domingo):**
-Escreve: "Vou explorar a trilha de Backend Developer com Python, porque gosto de entender como sistemas funcionam por dentro, o mercado pede exatamente as tecnologias que mais me interessam e a carreira tem boa remuneração e trabalho remoto."
-Compartilha com a prima. A prima responde: "Você vai arrasar."
-
-**Dia 8:**
-Manifesto escrito:
+**Semana 2:**
+Julia transforma essa percepção em compromisso concreto. Ela escreve seu manifesto:
 - Trilha: Backend Developer (Python)
 - Meta: API de gerenciamento de tarefas com autenticação JWT, no GitHub, com testes
 - Tecnologias: Python, FastAPI, PostgreSQL, Docker, pytest
 - Projeto: TaskFlow API
 
-**Dias 9-10:**
-Cronograma montado: 1h30/dia de segunda a sexta + 2h no sábado. Total: 9,5h/semana.
-
-**Dias 11-12:**
-Ambiente instalado: Python 3.12 via pyenv, VS Code com extensões, Docker Desktop, DBeaver. GitHub configurado com SSH. Repositório `plano-90-dias` criado com manifesto em commit.
-
-**Dias 13-14:**
-Rodou "Hello World" em Python via terminal. Criou README no repo com plano. Está pronta para a Fase 2.
+Na mesma semana, monta um cronograma realista, instala Python, Docker, VS Code e Git, configura o GitHub e cria o repositório `plano-90-dias` com o README inicial. Fecha a fase com ambiente funcionando e direção definida.
 
 ---
 
-## Fase 2: Dias 15 a 30 — Fundação Técnica
+## Fase 2: Semanas 3 e 4 — Fundação Técnica
 
-**Dias 15-21 (Semana 3):**
+**Semana 3:**
+Julia constrói a base técnica da trilha escolhida. Ela revisa Python, aprende HTTP e APIs REST, cria seu primeiro endpoint com FastAPI, pratica validação com Pydantic, conecta PostgreSQL via Docker e entende o básico de ORM com SQLAlchemy. Tudo o que aprende é acompanhado de pequenos exercícios e commits no GitHub.
 
-| Dia | O que estudou | Exercício feito |
-|---|---|---|
-| 15 | Python: funções, dicionários, list comprehensions | Função que filtra e ordena lista de tarefas por prioridade |
-| 16 | HTTP: verbos, status codes, como APIs funcionam | Fez requisições para API do GitHub com Insomnia |
-| 17 | FastAPI: instalação, primeiro endpoint | Rota `/hello?name=Julia` retornando saudação |
-| 18 | Pydantic: validação de dados | Schema de Tarefa com campos obrigatórios/opcionais |
-| 19 | PostgreSQL via Docker: conexão e SQL básico | Script Python que insere e lê tarefas do banco |
-| 20 | SQLAlchemy: ORM, mapeamento de classes | Refez o CRUD usando SQLAlchemy |
-| 21 | Revisão + commit | `diario.md` atualizado, tudo no GitHub |
-
-**Dias 22-26 (Semana 4):**
-
-| Dia | O que estudou | Exercício feito |
-|---|---|---|
-| 22 | JWT: como funciona, como gerar em Python | Rota `/login` que retorna token fictício |
-| 23 | bcrypt: hash de senha segura | Login usando bcrypt para validar senha |
-| 24 | Estrutura de projeto FastAPI: routers, models, schemas | Reorganizou o código em pastas |
-| 25 | pytest: testes unitários básicos | Primeiro teste verde para função de hash |
-| 26 | Revisão + resolução de dúvidas | Leu documentação do python-jose |
-
-**Dias 27-30:**
-Projeto desenhado:
+**Semana 4:**
+Julia aprofunda exatamente os tópicos que vai usar no projeto: JWT, hash de senha com bcrypt, estruturação de projeto em FastAPI e testes unitários com pytest. Com a base pronta, desenha o projeto:
 - Requisitos funcionais: cadastro, login, CRUD de tarefas com isolamento por usuário
 - Modelo de dados: tabelas `users` e `tasks`
 - 8 rotas planejadas
@@ -985,99 +800,43 @@ Projeto desenhado:
 
 ---
 
-## Fase 3: Dias 31 a 60 — Construção e Prática
+## Fase 3: Semanas 5 a 8 — Construção e Prática
 
-**Semana 5 (Dias 31-37): Autenticação**
+**Semana 5:**
+Julia monta a estrutura do projeto, modela usuários e tarefas, implementa cadastro, login e autenticação por token. Ao final da semana, a entrega é uma autenticação completa com testes iniciais.
 
-| Dia | O que fez |
-|---|---|
-| 31 | Setup: estrutura de pastas, dependências, Docker Compose com banco |
-| 32 | Modelos SQLAlchemy para User e Task; migration com Alembic |
-| 33 | `POST /auth/register`: hash de senha + salvar usuário |
-| 34 | `POST /auth/login`: validar senha + gerar JWT |
-| 35 | Middleware `get_current_user`: extrai e valida token do header |
-| 36 | Testes com pytest: hash de senha + geração de token ✅ |
-| 37 | Commit, tag `v0.0.1-auth`, atualização do README |
+**Semana 6:**
+Ela implementa o CRUD de tarefas, garante que cada usuário veja apenas os próprios dados, trata erros com respostas padronizadas e amplia a cobertura de testes. A entrega é o núcleo funcional do produto.
 
-**Semana 6 (Dias 38-44): CRUD de Tarefas**
+**Semana 7:**
+Julia cuida da infraestrutura e da qualidade: cria Dockerfile, Docker Compose, valida a execução do zero, amplia os testes, revisa a documentação da API e move segredos para `.env`. A entrega é a primeira versão funcional pronta para rodar em qualquer máquina.
 
-| Dia | O que fez |
-|---|---|
-| 38 | `POST /tasks`: criar tarefa vinculada ao usuário autenticado |
-| 39 | `GET /tasks`: listar com filtros (status, prioridade) via query params |
-| 40 | `GET /tasks/{id}`, `PUT /tasks/{id}`, `DELETE /tasks/{id}` com autorização |
-| 41 | Tratamento de erros: 404, 403, 422 padronizados |
-| 42 | Testes das rotas CRUD com test_client (banco SQLite em memória) |
-| 43 | Code review pessoal: removeu 3 duplicações, renomeou variáveis |
-| 44 | Commit + exemplos de uso no README (curl e Insomnia) |
-
-**Semana 7 (Dias 45-51): Docker e Qualidade**
-
-| Dia | O que fez |
-|---|---|
-| 45 | Dockerfile para FastAPI: `python:3.12-slim`, multi-stage |
-| 46 | Docker Compose: serviços `app` + `db`, rede isolada |
-| 47 | Teste de deploy zerado: clonou em pasta limpa, `docker compose up` ✅ |
-| 48 | Mais testes: cenários de erro (não autenticado, 404, dados inválidos) |
-| 49 | Swagger revisado: docstrings e exemplos de response em todas as rotas |
-| 50 | Segurança: `.env` para credenciais, `.env.example`, `.gitignore` |
-| 51 | Tag `v0.1.0` — primeira versão funcional ✅ |
-
-**Semana 8 (Dias 52-60): Polimento**
-
-| Dia | O que fez |
-|---|---|
-| 52-53 | README reescrito: badges, "3 comandos para rodar", tabela de rotas |
-| 54 | Screenshots do Swagger + GIF de 30s do fluxo completo |
-| 55 | Seção "Decisões Técnicas": FastAPI vs Django, PostgreSQL vs MongoDB, JWT vs sessões |
-| 56 | Checklist de segurança: encontrou log de e-mail em texto claro → corrigiu |
-| 57-60 | Polimento final. Projeto pronto. Cobertura: 75%. ✅ |
+**Semana 8:**
+Ela entra na fase de apresentação: reescreve o README, adiciona evidências visuais, documenta decisões técnicas e passa por um checklist de segurança. A entrega é um projeto pronto para ser mostrado em processo seletivo.
 
 ---
 
-## Fase 4: Dias 61 a 90 — Visibilidade e Posicionamento
+## Fase 4: Semanas 9 a 12 — Visibilidade e Posicionamento
 
-**Semana 9 (Dias 61-67): Presença Digital**
+**Semana 9:**
+Julia atualiza o LinkedIn com foto, título, seção "Sobre" e projeto em destaque. Também cria o GitHub Profile README, fixa repositórios importantes e publica seu primeiro post de aprendizado. O resultado é visibilidade inicial e novas conexões com recrutadoras e outras profissionais da área.
 
-**Dia 61:** LinkedIn atualizado:
-- *Foto:* tirada com o celular de frente à janela, fundo branco
-- *Título:* "Backend Developer (em formação) | Estudante de Eng. Computação no IFPE | Python · FastAPI · PostgreSQL · Docker"
-- *Sobre:* Parágrafo com trajetória + projeto + o que busca
-- *Projeto adicionado:* TaskFlow API com link do GitHub
+**Semana 10:**
+Ela entra em comunidades como WoMakersCode e PyLadies, participa de conversas, responde dúvidas, faz networking com quem interagiu com seu conteúdo e identifica uma mentora em potencial.
 
-**Dia 62:** GitHub Profile README criado. 6 repositórios relevantes fixados. Repositório do projeto com descrição, tópicos e README completo.
-
-**Dias 63-64:** 5 conexões novas no LinkedIn: 2 recrutadoras de empresas de tech, 1 tech lead de backend, 2 estudantes de computação de outras instituições. Mensagens personalizadas para cada uma.
-
-**Dias 65-67:** Primeiro post no LinkedIn escrito e publicado (template de história de aprendizado). Resultado após 48h: 47 curtidas, 12 comentários, 3 pedidos de conexão de recrutadoras.
-
-**Semana 10 (Dias 68-74): Networking**
-
-| Dia | O que fez |
-|---|---|
-| 68 | Entrou na WoMakersCode (Slack). Apresentou-se no #boas-vindas |
-| 69 | Respondeu dúvida sobre ORM vs SQL no canal #backend. Aprendeu algo novo ao pesquisar a resposta |
-| 70 | Conectou com 5 pessoas que comentaram no post |
-| 71-72 | Participou de live da PyLadies. Publicou resumo citando as palestrantes |
-| 73-74 | Identificou mentora em potencial (sênior de backend em fintech). Enviou mensagem de apresentação |
-
-**Semana 11 (Dias 75-81): Candidaturas**
-
-**Dia 75:** CV montado no Reactive Resume (1 página, moderno, resumo + projeto em destaque + habilidades + formação).
-
-**Dias 76-77:** Lista de vagas:
+**Semana 11:**
+Julia monta um CV de uma página e começa a se candidatar de forma estratégica. As vagas priorizadas na semana foram:
 1. Estágio Backend Python — Fintech (Gupy): 85% dos requisitos → Candidatou-se imediatamente
 2. Estágio Eng. Software — Saúde digital (LinkedIn): 75% → Candidatou-se com mensagem para recrutadora
 3. Trainee Tech — Varejo nacional (site da empresa): 65% → Candidatou-se (longo prazo)
 
-**Dias 78-81:** Estudo para possíveis entrevistas técnicas:
+Além das candidaturas, ela usa a semana para se preparar para entrevistas técnicas:
 - Revisou estruturas de dados (lista, pilha, fila, dicionário)
 - Praticou 5 exercícios no LeetCode (nível Easy)
 - Leu sobre perguntas comportamentais: "Me fale sobre você", "Por que backend?", "Qual foi o maior desafio técnico que enfrentou?"
 
-**Semana 12 (Dias 82-90): Consolidação**
-
-**Dias 82-85 — Retrospectiva:**
+**Semana 12:**
+Julia faz a retrospectiva do ciclo e registra:
 
 *O que entreguei:*
 - TaskFlow API: 8 rotas REST, autenticação JWT, PostgreSQL, Docker, 75% de cobertura
@@ -1092,9 +851,9 @@ Projeto desenhado:
 
 *O que não funcionou:* Tentei estudar de madrugada algumas vezes e o rendimento foi zero. Blocos diurnos no sábado de manhã funcionaram muito melhor.
 
-*Medos do Dia 1 que sumiram:* "Não sei se sou boa o suficiente para me candidatar." Já me candidatei. Uma recrutadora me pediu mais informações. Não espero mais me sentir "pronta".
+*Medos do começo que sumiram:* "Não sei se sou boa o suficiente para me candidatar." Já me candidatei. Uma recrutadora me pediu mais informações. Não espero mais me sentir "pronta".
 
-**Dias 86-90 — Manifesto do Ciclo 2:**
+Na mesma semana, ela escreve o Manifesto do Ciclo 2:
 
 *Trilha:* Backend — aprofundamento em sistemas distribuídos.
 
@@ -1105,29 +864,27 @@ Projeto desenhado:
 *Compromisso:* Documentar o processo publicamente no LinkedIn, uma vez por semana.
 
 *Agradecimento adicionado ao repositório:*
-"Obrigada à minha prima [Nome] pela conversa do Dia 5 que me fez ver que a tecnologia não precisa ser intimidadora. Obrigada à [Nome da mentora] pela conversa do Dia 77 que me lembrou que aprender em público é o que diferencia quem cresce de quem fica parado."
+"Obrigada à minha prima [Nome] pela conversa no início do ciclo, que me fez ver que a tecnologia não precisa ser intimidadora. Obrigada à [Nome da mentora] pela conversa na fase de candidaturas, que me lembrou que aprender em público é o que diferencia quem cresce de quem fica parado."
 
 ---
 
 ## Resumo visual — 90 dias da Julia
 
 ```
-DIA 1                           DIA 30                          DIA 60                         DIA 90
-  │                               │                               │                               │
-  ▼                               ▼                               ▼                               ▼
-[Estudante sem               [Sabe Python,              [API completa no              [3 candidaturas,
- direção clara]               FastAPI, SQL,              GitHub com JWT,               1 recrutadora
-                              PostgreSQL,                testes e Docker]              interessada,
-                              projeto desenhado]                                       comunidade ativa,
-                                                                                       manifesto do
-                                                                                       ciclo 2 pronto]
+SEMANA 1-2                    SEMANA 3-4                    SEMANA 5-8                    SEMANA 9-12
+      │                            │                            │                              │
+      ▼                            ▼                            ▼                              ▼
+[Escolha de trilha           [Base técnica              [Projeto completo no          [Candidaturas,
+ e direção clara]             consolidada e               GitHub com testes,            networking,
+                                             projeto desenhado]          Docker e documentação]        visibilidade e
+                                                                                                                                     ciclo 2 pronto]
 ```
 
 ---
 
 > **Lembre-se:** O sucesso dos 90 dias não se mede por ter conseguido o estágio — se mede por ter saído do ponto A e chegado ao ponto B com trabalho real feito e visível. O mercado de trabalho abre portas para quem tem algo concreto para mostrar, não para quem tem intenções de fazer algo no futuro.
 >
-> A Julia não precisou de condições perfeitas. Precisou de 90 dias e de começar no Dia 1.
+> A Julia não precisou de condições perfeitas. Precisou de 90 dias e de começar na primeira semana.
 
 ---
 
